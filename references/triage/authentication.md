@@ -94,7 +94,7 @@ Every command here is grounded in `docs/cloud/tcld/apikey.mdx`. The `tcld apikey
 
 ```bash
 # Create
-tcld apikey create --name <name>
+tcld apikey create --name <name> > <key_file>
 # Command and required flag:
 # Optional: --description, --duration, --expiry, --request-id
 #   --description:
